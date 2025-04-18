@@ -1,0 +1,1 @@
+Information about build process and `build.py` script

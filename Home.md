@@ -6,4 +6,4 @@ The purpose of this page is to collect useful information for the development of
 
 ## Table of contents
 
-- [Purpose & Content of `tudat-bundle`](#purpose-content.md)
+- [Purpose & Content of `tudat-bundle`](./#purpose-content.md)

@@ -6,4 +6,4 @@ The purpose of this page is to collect useful information for the development of
 
 ## Table of contents
 
-- [[Purpose and content|purpose-content.md]]
+- [[Purpose and content|/purpose-content]]

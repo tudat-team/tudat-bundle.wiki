@@ -1,6 +1,6 @@
-# Backwards compatibility: Installation
-
 The `install.py` and `uninstall.py` scripts have recently undergone important updates to make them safer and more robust. These updates also broke backwards compatibiliy, meaning that if you installed tudatpy using an older version of the `install.py` script, you might not be able to uninstall it using the new `uninstall.py` script. This page will show you how to fix this in just a couple of steps.
+
+# Steps
 
 ## 1. Try uninstalling normally
 

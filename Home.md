@@ -1,7 +1,5 @@
-# Tudat-bundle wiki
-
 Welcome to the `tudat-bundle` wiki! Here, you can find developer documentation for the `tudat-bundle` repository.
 
-## Pages
+# Topics
 
-- [Backwards compatibility: Installation](Home.md)
+- [Backwards compatibility: Installation](https://github.com/tudat-team/tudat-bundle/wiki/backwards-compatibility)
